@@ -34,15 +34,15 @@
     "dictionary-en-gb": "^3.0.0",
     "dictionary-es": "^4.0.0",
     "dictionary-fr": "^3.0.0",
-    "fast-xml-parser": "^5.11.1",
+    "fast-xml-parser": "^5.12.1",
     "franc": "^6.1.0",
     "html-to-text": "^9.0.5",
     "jquery": "^3.6.0",
     "jsdom": "^26.1.0",
-    "lighthouse": "^13.4.0",
+    "lighthouse": "^13.9.1",
     "lodash": "^4.18.1",
     "nlcst-to-string": "^4.0.0",
-    "puppeteer": "^25.2.1",
+    "puppeteer": "^26.3.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "puppeteer-extra-plugin-user-data-dir": "file:overrides/puppeteer-extra-plugin-user-data-dir",
@@ -53,7 +53,7 @@
     "retext-readability": "^8.0.0",
     "retext-spell": "^6.1.0",
     "sentiment": "^5.0.1",
-    "undici": "^7.29.1"
+    "undici": "^7.30.5"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.5",
@@ -66,7 +66,6 @@
     "jpeg-js": "^0.4.4"
   },
   "overrides": {
-    "puppeteer-extra-plugin-user-data-dir": "file:overrides/puppeteer-extra-plugin-user-data-dir",
-    "@sentry/node": "^10.61.0"
+    "puppeteer-extra-plugin-user-data-dir": "file:overrides/puppeteer-extra-plugin-user-data-dir"
   }
 }
